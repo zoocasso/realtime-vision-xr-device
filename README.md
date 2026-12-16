@@ -1,31 +1,27 @@
 # Vision Enhancement for an XR Headset
 
-**2024 XR Device Content Makerthon & Ideathon (Pangyo, Nov 2024) — team 3DOS; I owned all development and the on-stage demo. The code was lost; this repository holds a summary, headset captures and the slide pages with my own work.**
+**2024 XR Device Content Makerthon & Ideathon (Pangyo, Nov 2024) — team 3DOS; I owned all development and the on-stage demo. This repository holds a summary, headset captures and the slide pages with my own work.**
 
-Two published imaging methods from Prof. Myungjin Cho's research, Fourier peplography for fog and photon counting for low light, ported to C++/OpenCV as an Android native plugin for a Unity app and run live on the Metalens 2 headset's own camera.
+Two published imaging methods, Fourier peplography for fog and photon counting for low light, ported to C++/OpenCV as an Android native plugin for a Unity app and run live on the Metalens 2 headset's own camera.
 
 **Write-up:** listed under other work on the site ([English](https://zoocasso.github.io/en/work/) · [한국어](https://zoocasso.github.io/work/))
 
 <img src="docs/headset-demo.webp" alt="Screen recording from inside the headset, left eye: a hand presses the app's buttons; a dark room turns into a noisy but visible image with photon counting, and a fogged water tank becomes clearer with Fourier peplography" width="720">
 
-<sub>Recorded inside the headset (left eye) while the app ran: pressing its buttons by hand switches on photon counting in a dark room, then Fourier peplography on a fogged water tank. The stretches before each button press play at 2× speed; the frames are not edited. The frame rate was not measured.</sub>
+<sub>Recorded inside the headset (left eye) while the app ran: pressing its buttons by hand switches on photon counting in a dark room, then Fourier peplography on a fogged water tank. The stretches before each button press play at 2× speed; the frames are not edited.</sub>
 
-- **The methods are not mine.** Both are published work from Prof. Myungjin Cho's research.
-- **My part was the port.** I wrote both in C++/OpenCV, built them as an Android native plugin and wired it into a Unity app, so that they ran live on the headset. It was my first real-time implementation of them on a device.
-- **The image quality is limited by the headset.** Its camera gives a low-resolution image, so the results are rough: they show the methods running live on the device, not their best quality.
+**My part was the port.** I wrote both in C++/OpenCV, built them as an Android native plugin and wired it into a Unity app, so that they ran live on the headset.
 
 <img src="docs/diagram.png" alt="Headset camera frames go through the native C++/OpenCV plugin inside the Unity app to the headset display" width="780">
 
-<sub>Solid blue: my work · grey dashed: others' work (published methods) · white: device.</sub>
+<sub>Blue: my work · grey dashed: published methods · white: device.</sub>
 
 | At&nbsp;a&nbsp;glance | |
 | :--- | :--- |
 | **What** | Fog and smoke removal (Fourier peplography) and low-light recovery (photon counting), run live on the headset's own camera feed |
 | **My part** | The port and all of the development: the C++/OpenCV implementation, the Android native build and the Unity integration. Also the presentation and the on-stage demo |
-| **Others** | The two methods are published work from Prof. Myungjin Cho's research. Team 3DOS: five members of my undergraduate lab were registered |
-| **Numbers** | None: the frame rate was not measured, and the code was lost |
 | **Stack** | C++, OpenCV 3.4.16, Android native plugin (arm64-v8a), Unity 2021.3 (IL2CPP), Metalens 2 |
-| **Run · tests** | Not runnable: the source code was lost. The slide pages with my own work are in [`slides-excerpt.pdf`](slides-excerpt.pdf) |
+| **Slides** | The slide pages with my own work: [`slides-excerpt.pdf`](slides-excerpt.pdf) |
 
 ## What I built
 
@@ -56,7 +52,6 @@ Still frames taken through the device SDK (left eye only).
 
 - **Event:** 2024 XR Device Content Makerthon & Ideathon, Makerthon track, finals at the Pangyo Metaverse Hub, November 2024. Teams built content for the Metalens 2 headset.
 - **Team:** 3DOS. Five members of my undergraduate lab (3D Image Processing Systems Lab, Hankyong National University) were registered as the team; I did all of the development and gave the presentation and the on-stage demo.
-- **This repository:** this summary and the slide pages with my own work. The source code was lost, so it is not included.
 
 <details>
 <summary><b>About the slides</b></summary>
