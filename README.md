@@ -4,7 +4,7 @@
 
 Two published imaging methods, Fourier peplography for fog and photon counting for low light, ported to C++/OpenCV as an Android native plugin for a Unity app and run live on the Metalens 2 headset's own camera.
 
-**Write-up:** listed under other work on the site ([English](https://zoocasso.github.io/en/work/) · [한국어](https://zoocasso.github.io/work/))
+**Write-up:** [English](https://zoocasso.github.io/en/research/xr-headset/) · [한국어](https://zoocasso.github.io/kr/research/xr-headset/)
 
 <img src="docs/headset-demo.webp" alt="Screen recording from inside the headset, left eye: a hand presses the app's buttons; a dark room turns into a noisy but visible image with photon counting, and a fogged water tank becomes clearer with Fourier peplography" width="720">
 
