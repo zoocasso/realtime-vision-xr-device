@@ -10,8 +10,6 @@ Two published imaging methods, Fourier peplography for fog and photon counting f
 
 <sub>Recorded inside the headset (left eye) while the app ran: pressing its buttons by hand switches on photon counting in a dark room, then Fourier peplography on a fogged water tank. The stretches before each button press play at 2× speed; the frames are not edited.</sub>
 
-**My part was the port.** I wrote both in C++/OpenCV, built them as an Android native plugin and wired it into a Unity app, so that they ran live on the headset.
-
 <img src="docs/diagram.png" alt="Headset camera frames go through the native C++/OpenCV plugin inside the Unity app to the headset display" width="780">
 
 <sub>Blue: my work · grey dashed: published methods · white: device.</sub>
